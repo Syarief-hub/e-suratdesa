@@ -54,7 +54,7 @@
 			</div>
 			<div class="card-footer">
 				<div class="d-flex justify-content-center links">
-					<span style="font-size:8pt">Copyright &copy; 2019 <a href="../" class="text-decoration-none text-white">e-SuratDesa</a></span>
+					<span style="font-size:8pt">Copyright &copy; 2025 <a href="../" class="text-decoration-none text-white">e-SuratDesa</a></span>
 				</div>
 				<div class="d-flex justify-content-center">
 					<span class="text-white" style="font-size:8pt">All rights reserved.</span>

@@ -70,7 +70,7 @@
 	<a href="surat/" class="btn btn-outline-light" style="font-size:15pt"><i class="fas fa-envelope"></i> BUAT SURAT</a>
 </div>
 <div class="footer bg-transparent text-center mb-3 ">
-    <span class="text-light"><strong>Copyright &copy; 2019 <a href="#" class="text-decoration-none text-white">e-SuratDesa</a>.</strong> All rights reserved.</span>
+    <span class="text-light"><strong>Copyright &copy; 2025 <a href="#" class="text-decoration-none text-white">e-SuratDesa</a>.</strong> All rights reserved.</span>
 </div>
 </body>
 </html>
